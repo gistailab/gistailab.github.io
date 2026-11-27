@@ -64,13 +64,11 @@ title: "DemoFlow: From One Demonstration to Unseen Interactions via 3D Flow"
     </table>
     <br>
     <br>
-    <!-- Teaser video ---- -->
-    <video width="85%" autoplay muted loop playsinline poster="./assets/image/teaser_a.jpg">
-            <source src="./assets/video/teaser_a.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-        </video>
-    <br>
-    <em>One demonstration. Edit the flow. The action follows, and the policy succeeds on a layout it never saw.</em>
+    <!-- Main video ---- (supplementary video, 720p preview, 4 min 55 s, no audio) -->
+    <video width="100%" controls autoplay muted loop playsinline poster="./assets/image/supp_main.jpg">
+        <source src="./assets/video/supp_main.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
 </center>
 <br>
 <br>
@@ -598,9 +596,161 @@ One policy call takes **105 ms**, against 44–49 s for PPI's 1000 DDPM steps (>
 <br>
 # Real World
 
-Four tasks on two Franka arms: cable on hook, item in drawer, same-color Lego, plate in dish rack. Videos are coming.
+Four tasks on two Franka arms, 25 trials per policy on test scenes (Tab. 5). One edited demonstration reaches 71% on average, against 35% for 25 unedited demonstrations and 26% for PPI with 50 demonstrations.
 
-<!-- TODO: real-robot videos (H.264, < 10 MB each) into ./assets/video/real_<task>.mp4 and a row() per task. -->
+| Task | DemoFlow, 1 demo + edits | DemoFlow, 25 demos, no edits | PPI, 50 demos |
+|---|:---:|:---:|:---:|
+| Put item in drawer | **88** | 44 | 28 |
+| Disassemble Lego | **60** | 16 | 48 |
+| Hang cable | **64** | 44 | 20 |
+| Insert plate | **72** | 36 | 8 |
+| **Mean** | **71** | 35 | 26 |
+
+For each task: the single demonstration and four edits generated from it for training (training labels, not rollouts), then one logged trial per policy on the same test scene, chosen where DemoFlow succeeds. People are blurred.
+
+## Put item in drawer
+
+<center>
+    <table style="border: none; display: initial;">
+        <tbody>
+            <tr style="border: none;">
+                <td style="border: none;" width="100%">
+                    <video width="100%" autoplay muted loop playsinline poster="./assets/image/real_drawer_aug.jpg">
+            <source src="./assets/video/real_drawer_aug.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+                    <br><em>One demonstration and its edits</em>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</center>
+<br>
+
+<center>
+    <table style="border: none; display: initial;">
+        <tbody>
+            <tr style="border: none;">
+                <td style="border: none;" width="100%">
+                    <video width="100%" autoplay muted loop playsinline poster="./assets/image/real_drawer_T13.jpg">
+            <source src="./assets/video/real_drawer_T13.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+                    <br><em>Test scene T13: DemoFlow (1 demo + edits) vs DemoFlow (25 demos) vs PPI (50 demos)</em>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</center>
+<br>
+
+## Disassemble Lego
+
+<center>
+    <table style="border: none; display: initial;">
+        <tbody>
+            <tr style="border: none;">
+                <td style="border: none;" width="100%">
+                    <video width="100%" autoplay muted loop playsinline poster="./assets/image/real_lego_aug.jpg">
+            <source src="./assets/video/real_lego_aug.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+                    <br><em>One demonstration and its edits</em>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</center>
+<br>
+
+<center>
+    <table style="border: none; display: initial;">
+        <tbody>
+            <tr style="border: none;">
+                <td style="border: none;" width="100%">
+                    <video width="100%" autoplay muted loop playsinline poster="./assets/image/real_lego_T17.jpg">
+            <source src="./assets/video/real_lego_T17.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+                    <br><em>Test scene T17: DemoFlow (1 demo + edits) vs DemoFlow (25 demos) vs PPI (50 demos)</em>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</center>
+<br>
+
+## Hang cable
+
+<center>
+    <table style="border: none; display: initial;">
+        <tbody>
+            <tr style="border: none;">
+                <td style="border: none;" width="100%">
+                    <video width="100%" autoplay muted loop playsinline poster="./assets/image/real_ring_aug.jpg">
+            <source src="./assets/video/real_ring_aug.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+                    <br><em>One demonstration and its edits</em>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</center>
+<br>
+
+<center>
+    <table style="border: none; display: initial;">
+        <tbody>
+            <tr style="border: none;">
+                <td style="border: none;" width="100%">
+                    <video width="100%" autoplay muted loop playsinline poster="./assets/image/real_ring_T22.jpg">
+            <source src="./assets/video/real_ring_T22.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+                    <br><em>Test scene T22: DemoFlow (1 demo + edits) vs DemoFlow (25 demos) vs PPI (50 demos)</em>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</center>
+<br>
+
+## Insert plate
+
+<center>
+    <table style="border: none; display: initial;">
+        <tbody>
+            <tr style="border: none;">
+                <td style="border: none;" width="100%">
+                    <video width="100%" autoplay muted loop playsinline poster="./assets/image/real_plate_aug.jpg">
+            <source src="./assets/video/real_plate_aug.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+                    <br><em>One demonstration and its edits</em>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</center>
+<br>
+
+<center>
+    <table style="border: none; display: initial;">
+        <tbody>
+            <tr style="border: none;">
+                <td style="border: none;" width="100%">
+                    <video width="100%" autoplay muted loop playsinline poster="./assets/image/real_plate_T08.jpg">
+            <source src="./assets/video/real_plate_T08.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+                    <br><em>Test scene T08: DemoFlow (1 demo + edits) vs DemoFlow (25 demos) vs PPI (50 demos)</em>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</center>
+<br>
 
 <br>
 <br>
