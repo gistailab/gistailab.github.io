@@ -1,74 +1,52 @@
 ---
 title: "DemoFlow: From One Demonstration to Unseen Interactions via 3D Flow"
 ---
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Noto+Sans:wght@400;600&display=swap">
+<style>
+.df-hero{display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start;margin:24px 0 8px}
+.df-left{flex:1 1 440px;min-width:0}
+.df-right{flex:0 1 380px;min-width:0}
+.df-title{font-family:"Source Serif 4",Georgia,serif;font-weight:600;font-size:clamp(56px,10vw,112px);line-height:1;letter-spacing:.01em;color:#1b1f24;margin:0;border:0;padding:0}
+.df-rule{width:150px;height:4px;margin:26px 0 22px;background:linear-gradient(90deg,#3b6fb6 0 50%,#c2416b 50% 100%);border-radius:2px}
+.df-sub{font-family:"Source Serif 4",Georgia,serif;font-weight:400;font-size:clamp(24px,3vw,34px);line-height:1.25;color:#24292f;margin:0 0 26px;text-wrap:balance}
+.df-authors{font-family:"Noto Sans",Arial,sans-serif;font-size:17px;line-height:1.6;color:#24292f}
+.df-aff{font-family:"Noto Sans",Arial,sans-serif;font-size:14px;line-height:1.6;color:#57606a;margin-top:4px}
+.df-tldr{font-family:"Noto Sans",Arial,sans-serif;font-size:17px;line-height:1.6;color:#24292f;margin:22px 0 24px;max-width:62ch}
+.df-tldr .k{font-size:12px;font-weight:600;letter-spacing:.12em;color:#3b6fb6;margin-right:10px}
+.df-btns{display:flex;flex-wrap:wrap;gap:12px}
+.df-btn{display:inline-flex;align-items:center;gap:8px;background:#1b1f24;color:#fff!important;border-radius:999px;padding:10px 22px;font-family:"Noto Sans",Arial,sans-serif;font-size:16px;text-decoration:none!important}
+.df-btn:hover{background:#3b4048}
+.df-right video{width:100%;display:block;border-radius:4px}
+.df-cap{font-family:"Noto Sans",Arial,sans-serif;font-size:13px;color:#57606a;margin-top:8px;line-height:1.5}
+.df-cap .b{color:#3b6fb6;font-weight:600}.df-cap .r{color:#c2416b;font-weight:600}
+</style>
+<div class="df-hero">
+<div class="df-left">
+<h1 class="df-title">DemoFlow</h1>
+<div class="df-rule"></div>
+<p class="df-sub">From One Demonstration to Unseen Interactions via 3D Flow</p>
+<div class="df-authors"><span class="df-au">Anonymous Authors</span></div>
+<div class="df-aff"></div>
+<p class="df-tldr"><span class="k">TL;DR</span><b>DemoFlow</b> edits the 3D flow of one demonstration into many new demonstrations, and a policy that reads its actions from only that flow handles placements, targets, and rope shapes it never saw.</p>
+<div class="df-btns">
+<a class="df-btn" href="#"><i class="bi bi-file-earmark-text-fill"></i> Paper</a>
+<a class="df-btn" href="#"><i class="bi bi-journal-text"></i> arXiv</a>
+<a class="df-btn" href="#"><i class="bi bi-play-fill"></i> Video</a>
+<a class="df-btn" href="#"><i class="bi bi-github"></i> Code</a>
+</div>
+</div>
+<div class="df-right">
+<video autoplay muted loop playsinline poster="./assets/image/teaser_a.jpg"><source src="./assets/video/teaser_a.mp4" type="video/mp4"></video>
+<div class="df-cap">One demonstration, edited: <span class="b">blue</span> = edited 3D flow, <span class="r">red</span> = edited action. The policy then succeeds on layouts it never saw.</div>
+</div>
+</div>
 <br>
-<!-- TODO before going public: authors, venue, button links, BibTeX, Acknowledgements (search "TODO"). -->
-
 <center>
-    <img src="./assets/image/logo.webp" alt="DemoFlow logo" width="45%"/>
-    <h1 style="display: block;">
-        From One Demonstration to Unseen Interactions<br>
-        via 3D Flow
-    </h1>
-    <br>
-    <!-- TODO: venue, e.g. "published in 27' IEEE RA-L" -->
-    Under review <br>
-    <br>
-    <!-- Authors ---- TODO: replace with the real author list (mailto links, * equal contribution, † corresponding) -->
-    <table style="border: none; display: initial;">
-        <tbody>
-            <tr style="border: none;">
-                <td style="border: none;">Anonymous Authors</td>
-            </tr>
-        </tbody>
-    </table>
-    <br>
-    <table style="border: none; display: initial;">
-        <tbody>
-            <tr style="border: none;">
-                    <sup>1</sup>Gwangju Institute of Science and Technology (GIST)
-            </tr>
-        </tbody>
-    </table>
-    <br>
-    <br>
-    <!-- Links ---- TODO: fill in hrefs -->
-    <table style="border: none; display: initial;">
-        <tbody>
-            <tr style="border: none;">
-                <td style="border: none;">
-                    <a href="#" style="color: #ffffff">
-                        <div class="link_button">
-                            <i class="bi bi-file-earmark-richtext"></i> Paper
-                        </div>
-                    </a>
-                </td>
-                <td style="border: none;"></td> <!-- intervals -->
-                <td style="border: none;">
-                    <a href="#" style="color: #ffffff">
-                        <div class="link_button">
-                            <i class="bi bi-github"></i> Code
-                        </div>
-                    </a>
-                </td>
-                <td style="border: none;"></td> <!-- intervals -->
-                <td style="border: none;">
-                    <a href="#" style="color: #ffffff">
-                        <div class="link_button">
-                            <i class="bi bi-youtube"></i> Video
-                        </div>
-                    </a>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-    <br>
-    <br>
-    <!-- Main video ---- (supplementary video, 720p preview, 4 min 55 s, no audio) -->
-    <video width="100%" controls autoplay muted loop playsinline poster="./assets/image/supp_main.jpg">
-        <source src="./assets/video/supp_main.mp4" type="video/mp4">
-        Your browser does not support the video tag.
-    </video>
+<!-- Main video: supplementary video, 720p preview, 4 min 55 s, no audio -->
+<video width="100%" controls autoplay muted loop playsinline poster="./assets/image/supp_main.jpg">
+<source src="./assets/video/supp_main.mp4" type="video/mp4">
+Your browser does not support the video tag.
+</video>
 </center>
 <br>
 <br>
