@@ -4,7 +4,7 @@ title: "DemoFlow: From One Demonstration to Unseen Interactions via 3D Flow"
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Noto+Sans:wght@400;600&display=swap">
 <style>
 .df-hero{display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start;margin:24px 0 8px}
-.df-left{flex:1 1 560px;min-width:0;container-type:inline-size}
+.df-left{flex:1 1 100%;min-width:0;container-type:inline-size}
 .df-right{flex:0 1 360px;min-width:0}
 .markdown-body h1.df-title{font-family:"Source Serif 4",Georgia,serif;font-weight:600;font-size:clamp(56px,10vw,112px);line-height:1;letter-spacing:.01em;color:#1b1f24;margin:0!important;border:0!important;padding:0!important}
 .df-rule{width:150px;height:4px;margin:26px 0 22px;background:linear-gradient(90deg,#3b6fb6 0 50%,#c2416b 50% 100%);border-radius:2px}
@@ -39,10 +39,6 @@ title: "DemoFlow: From One Demonstration to Unseen Interactions via 3D Flow"
 <a class="df-btn" href="#"><i class="bi bi-play-fill"></i> Video</a>
 <a class="df-btn" href="#"><i class="bi bi-github"></i> Code</a>
 </div>
-</div>
-<div class="df-right">
-<video autoplay muted loop playsinline poster="./assets/image/teaser_a.jpg"><source src="./assets/video/teaser_a.mp4" type="video/mp4"></video>
-<div class="df-cap">One demonstration, edited: <span class="b">blue</span> = edited 3D flow, <span class="r">red</span> = edited action. The policy then succeeds on layouts it never saw.</div>
 </div>
 </div>
 <br>
