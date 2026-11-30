@@ -4,11 +4,12 @@ title: "DemoFlow: From One Demonstration to Unseen Interactions via 3D Flow"
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Noto+Sans:wght@400;600&display=swap">
 <style>
 .df-hero{display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start;margin:24px 0 8px}
-.df-left{flex:1 1 440px;min-width:0}
-.df-right{flex:0 1 380px;min-width:0}
-.df-title{font-family:"Source Serif 4",Georgia,serif;font-weight:600;font-size:clamp(56px,10vw,112px);line-height:1;letter-spacing:.01em;color:#1b1f24;margin:0;border:0;padding:0}
+.df-left{flex:1 1 560px;min-width:0;container-type:inline-size}
+.df-right{flex:0 1 360px;min-width:0}
+.markdown-body h1.df-title{font-family:"Source Serif 4",Georgia,serif;font-weight:600;font-size:clamp(56px,10vw,112px);line-height:1;letter-spacing:.01em;color:#1b1f24;margin:0!important;border:0!important;padding:0!important}
 .df-rule{width:150px;height:4px;margin:26px 0 22px;background:linear-gradient(90deg,#3b6fb6 0 50%,#c2416b 50% 100%);border-radius:2px}
-.df-sub{font-family:"Source Serif 4",Georgia,serif;font-weight:400;font-size:clamp(24px,3vw,34px);line-height:1.25;color:#24292f;margin:0 0 26px;text-wrap:balance}
+.markdown-body p.df-sub{font-family:"Source Serif 4",Georgia,serif;font-weight:400;font-size:clamp(15px,2.1vw,30px);font-size:clamp(15px,3.3cqi,30px);line-height:1.25;color:#24292f;margin:0 0 26px;text-align:left;white-space:nowrap}
+.df-hero,.df-hero p,.df-hero div{text-align:left}
 .df-authors{font-family:"Noto Sans",Arial,sans-serif;font-size:17px;line-height:1.6;color:#24292f}
 .df-aff{font-family:"Noto Sans",Arial,sans-serif;font-size:14px;line-height:1.6;color:#57606a;margin-top:4px}
 .df-tldr{font-family:"Noto Sans",Arial,sans-serif;font-size:17px;line-height:1.6;color:#24292f;margin:22px 0 24px;max-width:62ch}
