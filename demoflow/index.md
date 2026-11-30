@@ -25,8 +25,12 @@ title: "DemoFlow: From One Demonstration to Unseen Interactions via 3D Flow"
 <h1 class="df-title">DemoFlow</h1>
 <div class="df-rule"></div>
 <p class="df-sub">From One Demonstration to Unseen Interactions via 3D Flow</p>
-<div class="df-authors"><span class="df-au">Anonymous Authors</span></div>
-<div class="df-aff"></div>
+<div class="df-authors"><span class="df-au">Sangjun Noh<sup>*</sup></span>,
+<span class="df-au">Dongwoo Nam<sup>*</sup></span>,
+<span class="df-au">Seunghyeok Hyun</span>,
+<span class="df-au">Kangmin Kim</span>,
+<span class="df-au">Kyoobin Lee<sup>†</sup></span></div>
+<div class="df-aff"><div><sup>*</sup>Equal contribution</div><div><sup>†</sup>Corresponding author</div></div>
 <p class="df-tldr"><span class="k">TL;DR</span><b>DemoFlow</b> edits the 3D flow of one demonstration into many new demonstrations, and a policy that reads its actions from only that flow handles placements, targets, and rope shapes it never saw.</p>
 <div class="df-btns">
 <a class="df-btn" href="#"><i class="bi bi-file-earmark-text-fill"></i> Paper</a>
@@ -738,7 +742,7 @@ For each task: the single demonstration and four edits generated from it for tra
 ```
 @misc{demoflow2027,
     title={DemoFlow: From One Demonstration to Unseen Interactions via 3D Flow},
-    author={Anonymous Authors},
+    author={Noh, Sangjun and Nam, Dongwoo and Hyun, Seunghyeok and Kim, Kangmin and Lee, Kyoobin},
     year={2027},
     note={Citation to be added with the arXiv version}
 }
